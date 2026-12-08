@@ -1,0 +1,5 @@
+discord.py[voice]>=2.7.0
+yt-dlp
+aiohttp
+python-dotenv
+imageio-ffmpeg
